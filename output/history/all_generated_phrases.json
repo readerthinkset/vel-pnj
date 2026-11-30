@@ -3072,7 +3072,28 @@
       "transliteration": "Tusi mainu saara din muskuraunde ho.",
       "category": "Happiness",
       "generated_at": "2026-11-29T18:39:49.610865"
+    },
+    {
+      "english": "Hi! How’s your day treating you?",
+      "punjabi": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ! ਦਿਨ ਕਿਵੇਂ ਜਾ ਰਿਹਾ ਹੈ?",
+      "transliteration": "Sat sri akaal! Din kiven ja reha hai?",
+      "category": "Greetings",
+      "generated_at": "2026-11-30T03:03:17.788413"
+    },
+    {
+      "english": "Hello, hope you’re feeling good today.",
+      "punjabi": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ, ਅੱਜ ਤੁਸੀਂ ਚੰਗਾ ਮਹਿਸੂਸ ਕਰ ਰਹੇ ਹੋ?",
+      "transliteration": "Sat sri akaal, aj tusi changa mehsus kar rahe ho?",
+      "category": "Greetings",
+      "generated_at": "2026-11-30T03:03:17.788426"
+    },
+    {
+      "english": "Hey, what’s new with you today?",
+      "punjabi": "ਹੇ, ਅੱਜ ਤੁਹਾਡੇ ਨਾਲ ਕੀ ਨਵਾਂ ਹੈ?",
+      "transliteration": "Hey, aj tuhade naal ki navaan hai?",
+      "category": "Greetings",
+      "generated_at": "2026-11-30T03:03:17.788428"
     }
   ],
-  "last_updated": "2026-11-29T18:39:49.610867"
+  "last_updated": "2026-11-30T03:03:17.788429"
 }
