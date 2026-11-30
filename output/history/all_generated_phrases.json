@@ -3093,7 +3093,28 @@
       "transliteration": "Hey, aj tuhade naal ki navaan hai?",
       "category": "Greetings",
       "generated_at": "2026-11-30T03:03:17.788428"
+    },
+    {
+      "english": "I wake up early, then stretch.",
+      "punjabi": "ਮੈਂ ਜਲਦੀ ਉੱਠਦਾ ਹਾਂ, ਫਿਰ ਖਿੱਚਦਾ ਹਾਂ।",
+      "transliteration": "Main jaldi uthda haan, phir kichta haan.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-30T12:43:33.431969"
+    },
+    {
+      "english": "I wash my face, and smile.",
+      "punjabi": "ਮੈਂ ਚਿਹਰਾ ਧੋਂਦਾ ਹਾਂ, ਤੇ ਮੁਸਕੁਰਾਂਦਾ ਹਾਂ।",
+      "transliteration": "Main chehra dhounda haan, te muskuraunda haan.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-30T12:43:33.431981"
+    },
+    {
+      "english": "I take a quick shower, today.",
+      "punjabi": "ਮੈਂ ਅੱਜ ਜਲਦੀ ਨ੍ਹਾ ਲੈਂਦਾ ਹਾਂ।",
+      "transliteration": "Main ajj jaldi naha lenda haan.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-30T12:43:33.431983"
     }
   ],
-  "last_updated": "2026-11-30T03:03:17.788429"
+  "last_updated": "2026-11-30T12:43:33.431984"
 }
