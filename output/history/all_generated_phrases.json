@@ -3156,7 +3156,28 @@
       "transliteration": "Shubha saver, tuhāḍā dina vadhī'ā rahe.",
       "category": "Emergency",
       "generated_at": "2026-12-01T10:19:25.468205"
+    },
+    {
+      "english": "My tooth hurts, please help me.",
+      "punjabi": "ਮੇਰੇ ਦੰਦ ਨੂੰ ਦਰਦ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਮਦਦ ਕਰੋ।",
+      "transliteration": "Mere dant nu dard hai, kirpa karke madad karo.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-01T20:13:53.099323"
+    },
+    {
+      "english": "I bumped my elbow, it stings.",
+      "punjabi": "ਮੇਰਾ ਕੋਹਣੀ ਵੱਜ ਗਿਆ, ਚੁਭ ਰਿਹਾ ਹੈ।",
+      "transliteration": "Mera kohni vajh gaya, chubh reha hai.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-01T20:13:53.099334"
+    },
+    {
+      "english": "Hold my hand, I’m dizzy.",
+      "punjabi": "ਮੇਰਾ ਹੱਥ ਫੜੋ, ਮੈਨੂੰ ਚੱਕਰ ਆ ਰਹੇ ਹਨ।",
+      "transliteration": "Mera hath phado, mainu chakkar aa rahe ne.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-01T20:13:53.099336"
     }
   ],
-  "last_updated": "2026-12-01T10:19:25.468206"
+  "last_updated": "2026-12-01T20:13:53.099338"
 }
