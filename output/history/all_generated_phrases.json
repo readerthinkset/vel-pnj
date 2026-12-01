@@ -3135,7 +3135,28 @@
       "transliteration": "Vadiya defense, tusi changa rokiya",
       "category": "Sports",
       "generated_at": "2026-11-30T23:17:41.635819"
+    },
+    {
+      "english": "Hello, nice to meet you.",
+      "punjabi": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਖੁਸ਼ੀ ਹੋਈ।",
+      "transliteration": "Sat Sri Akal, tuhānuṁ mil ke khushī hoī.",
+      "category": "Emergency",
+      "generated_at": "2026-12-01T10:19:25.468187"
+    },
+    {
+      "english": "Thank you very much.",
+      "punjabi": "ਤੁਹਾਡਾ ਬਹੁਤ ਬਹੁਤ ਧੰਨਵਾਦ।",
+      "transliteration": "Tuhāḍā bahuta bahuta dhanavād.",
+      "category": "Emergency",
+      "generated_at": "2026-12-01T10:19:25.468203"
+    },
+    {
+      "english": "Good morning, have a great day.",
+      "punjabi": "ਸ਼ੁਭ ਸਵੇਰ, ਤੁਹਾਡਾ ਦਿਨ ਵਧੀਆ ਰਹੇ।",
+      "transliteration": "Shubha saver, tuhāḍā dina vadhī'ā rahe.",
+      "category": "Emergency",
+      "generated_at": "2026-12-01T10:19:25.468205"
     }
   ],
-  "last_updated": "2026-11-30T23:17:41.635820"
+  "last_updated": "2026-12-01T10:19:25.468206"
 }
