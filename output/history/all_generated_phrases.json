@@ -3198,7 +3198,28 @@
       "transliteration": "Thodi jehi sanbhaal, vadda fark paondi hai, dosto.",
       "category": "Kindness",
       "generated_at": "2026-12-02T07:49:27.331603"
+    },
+    {
+      "english": "I'm looking for a gift, please.",
+      "punjabi": "ਮੈਨੂੰ ਤੋਹਫ਼ਾ ਚਾਹੀਦਾ ਹੈ, ਜੀ।",
+      "transliteration": "Mainu tohfa chahida hai, ji.",
+      "category": "Shopping",
+      "generated_at": "2026-12-02T17:09:17.350245"
+    },
+    {
+      "english": "This looks nice, do you have more?",
+      "punjabi": "ਇਹ ਵਧੀਆ ਲੱਗਦਾ ਹੈ, ਹੋਰ ਵੀ ਹੈ?",
+      "transliteration": "Eh vadhiya lagda hai, hor vi hai?",
+      "category": "Shopping",
+      "generated_at": "2026-12-02T17:09:17.350256"
+    },
+    {
+      "english": "Where can I find hats and caps?",
+      "punjabi": "ਟੋਪੀਆਂ ਤੇ ਕੈਪ ਕਿੱਥੇ ਮਿਲਦੀਆਂ ਹਨ?",
+      "transliteration": "Topiyan te caps kithe mildiyan han?",
+      "category": "Shopping",
+      "generated_at": "2026-12-02T17:09:17.350258"
     }
   ],
-  "last_updated": "2026-12-02T07:49:27.331606"
+  "last_updated": "2026-12-02T17:09:17.350260"
 }
