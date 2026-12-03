@@ -3240,7 +3240,28 @@
       "transliteration": "Is vele, mainu ajj raat di tension hai",
       "category": "Feelings",
       "generated_at": "2026-12-03T01:21:58.878922"
+    },
+    {
+      "english": "I’m transferring money to my savings, now.",
+      "punjabi": "ਮੈਂ ਹੁਣ ਆਪਣੀ ਸੇਵਿੰਗਜ਼ ਲਈ ਪੈਸੇ ਟ੍ਰਾਂਸਫਰ ਕਰ ਰਿਹਾ",
+      "transliteration": "Main hun apni savings layi paise transfer kar reha/rahi haan.",
+      "category": "Finance",
+      "generated_at": "2026-12-03T12:29:01.021853"
+    },
+    {
+      "english": "Did the refund process successfully go through?",
+      "punjabi": "ਕੀ ਰਿਫੰਡ ਦੀ ਕਾਰਵਾਈ ਸਹੀ ਤਰ੍ਹਾਂ ਹੋ ਗਈ?",
+      "transliteration": "Ki refund di karvai sahi taran ho gai?",
+      "category": "Finance",
+      "generated_at": "2026-12-03T12:29:01.021865"
+    },
+    {
+      "english": "Can I pay in installments, please?",
+      "punjabi": "ਕੀ ਮੈਂ ਕਿਸ਼ਤਾਂ ਵਿੱਚ ਭੁਗਤਾਨ ਕਰ ਸਕਦਾ",
+      "transliteration": "Ki main kishtan vich bhugtan kar sakda/sakdi haan?",
+      "category": "Finance",
+      "generated_at": "2026-12-03T12:29:01.021866"
     }
   ],
-  "last_updated": "2026-12-03T01:21:58.878924"
+  "last_updated": "2026-12-03T12:29:01.021868"
 }
