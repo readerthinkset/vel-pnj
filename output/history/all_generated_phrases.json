@@ -3219,7 +3219,28 @@
       "transliteration": "Topiyan te caps kithe mildiyan han?",
       "category": "Shopping",
       "generated_at": "2026-12-02T17:09:17.350258"
+    },
+    {
+      "english": "I feel peaceful inside, finally resting.",
+      "punjabi": "ਮੈਨੂੰ ਅੰਦਰੋਂ ਸ਼ਾਂਤੀ ਮਹਿਸੂਸ ਹੋ ਰਹੀ ਹੈ।",
+      "transliteration": "Mainu andro shanti mehsoos ho rahi hai",
+      "category": "Feelings",
+      "generated_at": "2026-12-03T01:21:58.878908"
+    },
+    {
+      "english": "I’m a little embarrassed, I messed up.",
+      "punjabi": "ਮੈਂ ਥੋੜ੍ਹਾ ਸ਼ਰਮਿੰਦਾ ਹਾਂ, ਮੈਂ ਗਲਤੀ ਕਰ ਬੈਠਾ।",
+      "transliteration": "Main thodda sharminda haan, main galti kar baitha",
+      "category": "Feelings",
+      "generated_at": "2026-12-03T01:21:58.878920"
+    },
+    {
+      "english": "Right now, I feel tense about tonight.",
+      "punjabi": "ਇਸ ਵੇਲੇ, ਮੈਨੂੰ ਅੱਜ ਰਾਤ ਦੀ ਟੈਂਸ਼ਨ ਹੈ।",
+      "transliteration": "Is vele, mainu ajj raat di tension hai",
+      "category": "Feelings",
+      "generated_at": "2026-12-03T01:21:58.878922"
     }
   ],
-  "last_updated": "2026-12-02T17:09:17.350260"
+  "last_updated": "2026-12-03T01:21:58.878924"
 }
