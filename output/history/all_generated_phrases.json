@@ -3303,7 +3303,28 @@
       "transliteration": "Main har saah naal tainu chun da han.",
       "category": "Love",
       "generated_at": "2026-12-04T03:46:03.195340"
+    },
+    {
+      "english": "This app won’t open, help me please.",
+      "punjabi": "ਇਹ ਐਪ ਨਹੀਂ ਖੁੱਲ੍ਹ ਰਿਹਾ, ਕਿਰਪਾ ਕਰਕੇ ਮਦਦ ਕਰੋ।",
+      "transliteration": "Eh app nahi khulh reha, kirpa karke madad karo.",
+      "category": "Technology",
+      "generated_at": "2026-12-04T10:53:38.293928"
+    },
+    {
+      "english": "Can you check the signal strength?",
+      "punjabi": "ਕੀ ਤੁਸੀਂ ਸਿਗਨਲ ਦੀ ਤਾਕਤ ਚੈਕ ਕਰ ਸਕਦੇ ਹੋ?",
+      "transliteration": "Ki tusi signal di takat check kar sakde ho?",
+      "category": "Technology",
+      "generated_at": "2026-12-04T10:53:38.293940"
+    },
+    {
+      "english": "My laptop is running out of battery.",
+      "punjabi": "ਮੇਰਾ ਲੈਪਟਾਪ ਦੀ ਬੈਟਰੀ ਖਤਮ ਹੋ ਰਹੀ ਹੈ।",
+      "transliteration": "Mera laptop di battery khatam ho rehi hai.",
+      "category": "Technology",
+      "generated_at": "2026-12-04T10:53:38.293942"
     }
   ],
-  "last_updated": "2026-12-04T03:46:03.195341"
+  "last_updated": "2026-12-04T10:53:38.293944"
 }
