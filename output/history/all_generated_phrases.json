@@ -3324,7 +3324,28 @@
       "transliteration": "Mera laptop di battery khatam ho rehi hai.",
       "category": "Technology",
       "generated_at": "2026-12-04T10:53:38.293942"
+    },
+    {
+      "english": "Excuse me, what time is it?",
+      "punjabi": "ਮਾਫ਼ ਕਰਨਾ, ਕਿਹੜਾ ਵਕਤ ਹੋਇਆ ਹੈ?",
+      "transliteration": "Maaf karna, kihṛā vakat hoīā hai?",
+      "category": "Time",
+      "generated_at": "2026-12-04T18:55:14.499674"
+    },
+    {
+      "english": "Is it morning already?",
+      "punjabi": "ਕੀ ਸਵੇਰ ਹੋ ਚੁੱਕੀ ਹੈ?",
+      "transliteration": "Ki saver ho chukki hai?",
+      "category": "Time",
+      "generated_at": "2026-12-04T18:55:14.499687"
+    },
+    {
+      "english": "What time do you get off?",
+      "punjabi": "ਤੁਸੀਂ ਕਿਹੜੇ ਵਕਤ ਛੁੱਟੀ ਕਰਦੇ ਹੋ?",
+      "transliteration": "Tusi kihṛe vakat chhuṭṭī karde ho?",
+      "category": "Time",
+      "generated_at": "2026-12-04T18:55:14.499689"
     }
   ],
-  "last_updated": "2026-12-04T10:53:38.293944"
+  "last_updated": "2026-12-04T18:55:14.499691"
 }
