@@ -3387,7 +3387,28 @@
       "transliteration": "Ki eh kari mirchili hai, jaa halki?",
       "category": "Food",
       "generated_at": "2026-12-05T11:22:59.669157"
+    },
+    {
+      "english": "I’m building confidence, one conversation at a time.",
+      "punjabi": "ਮੈਂ ਇਕ-ਇਕ ਗੱਲਬਾਤ ਨਾਲ ਭਰੋਸਾ ਬਣਾ ਰਿਹਾ ਹਾਂ।",
+      "transliteration": "Main ik-ik galbaat naal bharosa bana reha haan.",
+      "category": "Growth",
+      "generated_at": "2026-12-05T18:44:17.575054"
+    },
+    {
+      "english": "I heard it wrong, then tried again.",
+      "punjabi": "ਮੈਂ ਗਲਤ ਸੁਣਿਆ, ਫਿਰ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ।",
+      "transliteration": "Main galat sunia, phir mud koshish keeti.",
+      "category": "Growth",
+      "generated_at": "2026-12-05T18:44:17.575066"
+    },
+    {
+      "english": "I can catch the meaning, more often.",
+      "punjabi": "ਮੈਂ ਹੁਣ ਕਦੇ-ਕਦੇ ਮਤਲਬ ਫੜ ਲੈਂਦਾ ਹਾਂ।",
+      "transliteration": "Main hun kadey-kadey matlab pharr lainda haan.",
+      "category": "Growth",
+      "generated_at": "2026-12-05T18:44:17.575068"
     }
   ],
-  "last_updated": "2026-12-05T11:22:59.669158"
+  "last_updated": "2026-12-05T18:44:17.575070"
 }
