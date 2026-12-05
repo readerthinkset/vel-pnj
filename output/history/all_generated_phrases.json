@@ -3345,7 +3345,28 @@
       "transliteration": "Tusi kihṛe vakat chhuṭṭī karde ho?",
       "category": "Time",
       "generated_at": "2026-12-04T18:55:14.499689"
+    },
+    {
+      "english": "I’ll stay calm, and keep trying.",
+      "punjabi": "ਮੈਂ ਸ਼ਾਂਤ ਰਹਾਂਗਾ, ਤੇ ਕੋਸ਼ਿਸ਼ ਕਰਦਾ ਰਹਾਂਗਾ।",
+      "transliteration": "Main shaant rahunga, te koshish karda rahanga.",
+      "category": "Confidence",
+      "generated_at": "2026-12-05T03:14:25.024695"
+    },
+    {
+      "english": "This is new, but I’ve got it.",
+      "punjabi": "ਇਹ ਨਵਾਂ ਹੈ, ਪਰ ਮੇਰੇ ਕੋਲ ਹੈ।",
+      "transliteration": "Eh navaan hai, par mere kol hai.",
+      "category": "Confidence",
+      "generated_at": "2026-12-05T03:14:25.024708"
+    },
+    {
+      "english": "I’m brave enough to speak first.",
+      "punjabi": "ਮੈਂ ਪਹਿਲਾਂ ਬੋਲਣ ਲਈ ਕਾਫ਼ੀ ਹਿੰਮਤਵਾਨ ਹਾਂ।",
+      "transliteration": "Main pihlaan bolan layee kaafi himatvaan haan.",
+      "category": "Confidence",
+      "generated_at": "2026-12-05T03:14:25.024710"
     }
   ],
-  "last_updated": "2026-12-04T18:55:14.499691"
+  "last_updated": "2026-12-05T03:14:25.024711"
 }
