@@ -3366,7 +3366,28 @@
       "transliteration": "Main pihlaan bolan layee kaafi himatvaan haan.",
       "category": "Confidence",
       "generated_at": "2026-12-05T03:14:25.024710"
+    },
+    {
+      "english": "Could I try that samosa, please?",
+      "punjabi": "ਕੀ ਮੈਂ ਉਹ ਸਮੋਸਾ ਚੱਖ ਸਕਦਾ ਹਾਂ, ਜੀ?",
+      "transliteration": "Ki main oh samosa chakh sakda haan, ji?",
+      "category": "Food",
+      "generated_at": "2026-12-05T11:22:59.669142"
+    },
+    {
+      "english": "Please bring the naan with ghee.",
+      "punjabi": "ਕਿਰਪਾ ਕਰਕੇ ਗhee ਨਾਲ ਨਾਨ ਲਿਆਓ।",
+      "transliteration": "Kirpa karke ghee naal naan leao.",
+      "category": "Food",
+      "generated_at": "2026-12-05T11:22:59.669155"
+    },
+    {
+      "english": "Is this curry spicy, or mild?",
+      "punjabi": "ਕੀ ਇਹ ਕਰੀ ਮਿਰਚੀਲੀ ਹੈ, ਜਾਂ ਹਲਕੀ?",
+      "transliteration": "Ki eh kari mirchili hai, jaa halki?",
+      "category": "Food",
+      "generated_at": "2026-12-05T11:22:59.669157"
     }
   ],
-  "last_updated": "2026-12-05T03:14:25.024711"
+  "last_updated": "2026-12-05T11:22:59.669158"
 }
