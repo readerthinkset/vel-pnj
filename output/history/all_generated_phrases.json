@@ -3429,7 +3429,28 @@
       "transliteration": "Main agge vadh raha/ rahi han, samajhan layi dhanvaad.",
       "category": "Forgiveness",
       "generated_at": "2026-12-06T02:53:01.387658"
+    },
+    {
+      "english": "Go left here, then take the next lane.",
+      "punjabi": "ਇੱਥੇ ਖੱਬੇ ਜਾਓ, ਫਿਰ ਅਗਲੀ ਲੇਨ ਲਵੋ।",
+      "transliteration": "Ithe khabbe jao, fir agli lane lavo.",
+      "category": "Directions",
+      "generated_at": "2026-12-06T11:13:22.473071"
+    },
+    {
+      "english": "Turn right at the intersection, please.",
+      "punjabi": "ਕਿਰਪਾ ਕਰਕੇ ਚੌਰਾਹੇ ’ਤੇ ਸੱਜੇ ਮੁੜੋ।",
+      "transliteration": "Kirpa karke chaurahе ’te sajje muro.",
+      "category": "Directions",
+      "generated_at": "2026-12-06T11:13:22.473084"
+    },
+    {
+      "english": "Take the first left, you’re close.",
+      "punjabi": "ਪਹਿਲਾਂ ਖੱਬੇ ਲਵੋ, ਤੁਸੀਂ ਨੇੜੇ ਹੋ।",
+      "transliteration": "Pehlaan khabbe lavo, tusi nere ho.",
+      "category": "Directions",
+      "generated_at": "2026-12-06T11:13:22.473085"
     }
   ],
-  "last_updated": "2026-12-06T02:53:01.387662"
+  "last_updated": "2026-12-06T11:13:22.473087"
 }
