@@ -3450,7 +3450,28 @@
       "transliteration": "Pehlaan khabbe lavo, tusi nere ho.",
       "category": "Directions",
       "generated_at": "2026-12-06T11:13:22.473085"
+    },
+    {
+      "english": "Okay, slow down, we’ll manage.",
+      "punjabi": "ਠੀਕ ਹੈ, ਹੌਲੇ ਕਰੋ, ਅਸੀਂ ਸੰਭਾਲ ਲਵਾਂਗੇ।",
+      "transliteration": "Thik hai, hole karo, asin sambhaal lavange.",
+      "category": "Patience",
+      "generated_at": "2026-12-06T18:39:54.876348"
+    },
+    {
+      "english": "Just breathe, let things settle.",
+      "punjabi": "ਬਸ ਸਾਹ ਲਓ, ਹਾਲਤਾਂ ਨੂੰ ਟਿਕਣ ਦਿਓ।",
+      "transliteration": "Bas saah lo, halataan nu tikṇ dyo.",
+      "category": "Patience",
+      "generated_at": "2026-12-06T18:39:54.876360"
+    },
+    {
+      "english": "It’s taking longer, keep going.",
+      "punjabi": "ਹਾਲੇ ਹੋਰ ਲੱਗੇਗਾ, ਤੂੰ ਜਾਰੀ ਰੱਖ।",
+      "transliteration": "Hale hor laggega, tu jari rakh.",
+      "category": "Patience",
+      "generated_at": "2026-12-06T18:39:54.876362"
     }
   ],
-  "last_updated": "2026-12-06T11:13:22.473087"
+  "last_updated": "2026-12-06T18:39:54.876363"
 }
