@@ -3492,7 +3492,28 @@
       "transliteration": "Ki tusi mainu ticket desk dikha sakde ho?",
       "category": "Purpose",
       "generated_at": "2026-12-07T02:57:29.911453"
+    },
+    {
+      "english": "Can I have a single bottle of water, please?",
+      "punjabi": "ਕੀ ਮੈਂ ਇੱਕ ਬੋਤਲ ਪਾਣੀ ਲੈ ਸਕਦਾ ਹਾਂ, ਕਿਰਪਾ ਕਰਕੇ?",
+      "transliteration": "Ki main ik botal pani lai sakda han, kirpa karke?",
+      "category": "Numbers",
+      "generated_at": "2026-12-07T12:26:14.286821"
+    },
+    {
+      "english": "Please pour two cups of coffee, thanks.",
+      "punjabi": "ਕਿਰਪਾ ਕਰਕੇ ਦੋ ਕੱਪ ਕੌਫੀ ਪਾ ਦਿਓ, ਧੰਨਵਾਦ।",
+      "transliteration": "Kirpa karke do kapp kofee paa dyo, dhannvaad.",
+      "category": "Numbers",
+      "generated_at": "2026-12-07T12:26:14.286835"
+    },
+    {
+      "english": "I’d like three pieces of pizza, please.",
+      "punjabi": "ਮੈਨੂੰ ਤਿੰਨ ਟੁਕੜੇ ਪੀਜ਼ਾ ਚਾਹੀਦੇ ਹਨ, ਕਿਰਪਾ ਕਰਕੇ।",
+      "transliteration": "Mainu tin tukhre pizza chahide han, kirpa karke.",
+      "category": "Numbers",
+      "generated_at": "2026-12-07T12:26:14.286836"
     }
   ],
-  "last_updated": "2026-12-07T02:57:29.911455"
+  "last_updated": "2026-12-07T12:26:14.286838"
 }
