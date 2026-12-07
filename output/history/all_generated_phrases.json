@@ -3471,7 +3471,28 @@
       "transliteration": "Hale hor laggega, tu jari rakh.",
       "category": "Patience",
       "generated_at": "2026-12-06T18:39:54.876362"
+    },
+    {
+      "english": "I want to book a table, please.",
+      "punjabi": "ਮੈਨੂੰ ਟੇਬਲ ਬੁੱਕ ਕਰਨੀ ਹੈ ਜੀ।",
+      "transliteration": "Mainu tebal book karni hai jee.",
+      "category": "Purpose",
+      "generated_at": "2026-12-07T02:57:29.911437"
+    },
+    {
+      "english": "I’m looking for a pharmacy nearby.",
+      "punjabi": "ਮੈਨੂੰ ਨੇੜੇ ਕੋਈ ਫਾਰਮੇਸੀ ਚਾਹੀਦੀ ਹੈ।",
+      "transliteration": "Mainu nere koi pharmacy chahidi hai.",
+      "category": "Purpose",
+      "generated_at": "2026-12-07T02:57:29.911451"
+    },
+    {
+      "english": "Could you show me the ticket desk?",
+      "punjabi": "ਕੀ ਤੁਸੀਂ ਮੈਨੂੰ ਟਿਕਟ ਡੈਸਕ ਦਿਖਾ ਸਕਦੇ ਹੋ?",
+      "transliteration": "Ki tusi mainu ticket desk dikha sakde ho?",
+      "category": "Purpose",
+      "generated_at": "2026-12-07T02:57:29.911453"
     }
   ],
-  "last_updated": "2026-12-06T18:39:54.876363"
+  "last_updated": "2026-12-07T02:57:29.911455"
 }
