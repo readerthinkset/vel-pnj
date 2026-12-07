@@ -3513,7 +3513,28 @@
       "transliteration": "Mainu tin tukhre pizza chahide han, kirpa karke.",
       "category": "Numbers",
       "generated_at": "2026-12-07T12:26:14.286836"
+    },
+    {
+      "english": "Keep your goal in sight, don’t quit.",
+      "punjabi": "ਆਪਣਾ ਟੀਚਾ ਸਾਹਮਣੇ ਰੱਖੋ, ਛੱਡੋ ਨਾ।",
+      "transliteration": "Aapna techa saahmne rakho, chhaddo naa.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-07T23:44:40.400359"
+    },
+    {
+      "english": "Even after mistakes, carry on today.",
+      "punjabi": "ਗਲਤੀ ਹੋ ਜਾਵੇ, ਅੱਜ ਵੀ ਜਾਰੀ ਰੱਖੋ।",
+      "transliteration": "Galti ho jaave, ajj vi jaari rakho.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-07T23:44:40.400371"
+    },
+    {
+      "english": "When you wobble, start again right away.",
+      "punjabi": "ਤੁਸੀਂ ਡਗਮਗਾਓ, ਫਿਰ ਤੁਰੰਤ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+      "transliteration": "Tusi dagmagao, fer turant mur koshish karo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-07T23:44:40.400373"
     }
   ],
-  "last_updated": "2026-12-07T12:26:14.286838"
+  "last_updated": "2026-12-07T23:44:40.400374"
 }
