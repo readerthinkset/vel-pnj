@@ -3576,7 +3576,28 @@
       "transliteration": "Tusi okhiyan gallan pehla vi sanbhaliyaan han, murr vi kar sakde ho.",
       "category": "Positive Life",
       "generated_at": "2026-12-08T13:50:37.092771"
+    },
+    {
+      "english": "What time does the next bus leave?",
+      "punjabi": "ਅਗਲੀ ਬੱਸ ਕਿਹੜੇ ਵੇਲੇ ਨਿਕਲਦੀ ਹੈ?",
+      "transliteration": "Agli bus kihṛe vele nikladi hai?",
+      "category": "Travel",
+      "generated_at": "2026-12-08T21:52:51.037582"
+    },
+    {
+      "english": "Is there a train going downtown today?",
+      "punjabi": "ਕੀ ਅੱਜ ਸ਼ਹਿਰ ਵਾਲੀ ਰੇਲਗੱਡੀ ਆ ਰਹੀ ਹੈ?",
+      "transliteration": "Ki ajh shehar valī relgaṛṛī aa rahī hai?",
+      "category": "Travel",
+      "generated_at": "2026-12-08T21:52:51.037598"
+    },
+    {
+      "english": "Where can I buy a transit card?",
+      "punjabi": "ਮੈਂ ਟ੍ਰਾਂਜ਼ਿਟ ਕਾਰਡ ਕਿੱਥੇ ਲੈ ਸਕਦਾ ਹਾਂ?",
+      "transliteration": "Main transit card kithe lai sakda hā̃?",
+      "category": "Travel",
+      "generated_at": "2026-12-08T21:52:51.037599"
     }
   ],
-  "last_updated": "2026-12-08T13:50:37.092773"
+  "last_updated": "2026-12-08T21:52:51.037601"
 }
