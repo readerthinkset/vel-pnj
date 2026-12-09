@@ -3618,7 +3618,28 @@
       "transliteration": "Wah, ajj mera kutta bada khush lagda hai.",
       "category": "Animals",
       "generated_at": "2026-12-09T06:17:47.683726"
+    },
+    {
+      "english": "I’m hopeful, things can improve.",
+      "punjabi": "ਮੈਨੂੰ ਉਮੀਦ ਹੈ, ਹਾਲਾਤ ਸੁਧਰ ਸਕਦੇ ਹਨ।",
+      "transliteration": "Mainu umeed hai, halat sudhar sakde han.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T15:46:48.411377"
+    },
+    {
+      "english": "We’ll make it through this, I think.",
+      "punjabi": "ਅਸੀਂ ਇਹ ਵੀ ਪਾਰ ਕਰ ਲਵਾਂਗੇ, ਮੈਨੂੰ ਲੱਗਦਾ ਹੈ।",
+      "transliteration": "Assi eh vi paar kar lavange, mainu lagda hai.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T15:46:48.411391"
+    },
+    {
+      "english": "Let’s keep our hearts open, today.",
+      "punjabi": "ਅੱਜ ਆਪਣੇ ਦਿਲ ਖੁੱਲ੍ਹੇ ਰੱਖੀਏ।",
+      "transliteration": "Aaj apne dil khulle rakhie.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T15:46:48.411392"
     }
   ],
-  "last_updated": "2026-12-09T06:17:47.683728"
+  "last_updated": "2026-12-09T15:46:48.411393"
 }
