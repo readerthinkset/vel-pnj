@@ -3597,7 +3597,28 @@
       "transliteration": "Main transit card kithe lai sakda hā̃?",
       "category": "Travel",
       "generated_at": "2026-12-08T21:52:51.037599"
+    },
+    {
+      "english": "That cat wants to come inside, please.",
+      "punjabi": "ਉਹ ਬਿੱਲੀ ਅੰਦਰ ਆਉਣਾ ਚਾਹੁੰਦੀ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ।",
+      "transliteration": "Oh billi andar auna chaundi hai, kirpa karke.",
+      "category": "Animals",
+      "generated_at": "2026-12-09T06:17:47.683713"
+    },
+    {
+      "english": "My puppy is chewing my shoe again.",
+      "punjabi": "ਮੇਰਾ ਪੁੱਪੀ ਫਿਰ ਮੇਰੀ ਜੁੱਤੀ ਚੱਬ ਰਿਹਾ ਹੈ।",
+      "transliteration": "Mera puppy phir meri jutti chabb reha hai.",
+      "category": "Animals",
+      "generated_at": "2026-12-09T06:17:47.683724"
+    },
+    {
+      "english": "Wow, the dog looks happy today.",
+      "punjabi": "ਵਾਹ, ਅੱਜ ਮੇਰਾ ਕੁੱਤਾ ਬੜਾ ਖੁਸ਼ ਲੱਗਦਾ ਹੈ।",
+      "transliteration": "Wah, ajj mera kutta bada khush lagda hai.",
+      "category": "Animals",
+      "generated_at": "2026-12-09T06:17:47.683726"
     }
   ],
-  "last_updated": "2026-12-08T21:52:51.037601"
+  "last_updated": "2026-12-09T06:17:47.683728"
 }
