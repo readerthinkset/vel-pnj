@@ -3639,7 +3639,28 @@
       "transliteration": "Aaj apne dil khulle rakhie.",
       "category": "Hope",
       "generated_at": "2026-12-09T15:46:48.411392"
+    },
+    {
+      "english": "I’m really happy today, yaar.",
+      "punjabi": "ਮੈਂ ਅੱਜ ਬਹੁਤ ਖੁਸ਼ ਹਾਂ, ਯਾਰ।",
+      "transliteration": "Main aaj bahut khush haan, yaar.",
+      "category": "Joy",
+      "generated_at": "2026-12-10T00:46:29.162122"
+    },
+    {
+      "english": "This feels amazing, I can’t believe it!",
+      "punjabi": "ਇਹ ਬਹੁਤ ਵਧੀਆ ਲੱਗ ਰਿਹਾ ਹੈ, ਯਕੀਨ ਨਹੀਂ ਆਉਂਦਾ!",
+      "transliteration": "Eh bahut vadhiya lag reha ae, yakeen nahi aaunda!",
+      "category": "Joy",
+      "generated_at": "2026-12-10T00:46:29.162139"
+    },
+    {
+      "english": "Good news! I’m so relieved, finally.",
+      "punjabi": "ਚੰਗੀ ਖ਼ਬਰ! ਮੈਂ ਬਹੁਤ ਰਾਹਤ ਮਹਿਸੂਸ ਕਰ ਰਿਹਾ ਹਾਂ, ਆਖ਼ਿਰਕਾਰ।",
+      "transliteration": "Changi khabar! Main bahut raahat mehsoos kar reha haan, aakhirkār.",
+      "category": "Joy",
+      "generated_at": "2026-12-10T00:46:29.162142"
     }
   ],
-  "last_updated": "2026-12-09T15:46:48.411393"
+  "last_updated": "2026-12-10T00:46:29.162145"
 }
