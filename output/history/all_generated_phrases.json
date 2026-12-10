@@ -3660,7 +3660,28 @@
       "transliteration": "Changi khabar! Main bahut raahat mehsoos kar reha haan, aakhirkār.",
       "category": "Joy",
       "generated_at": "2026-12-10T00:46:29.162142"
+    },
+    {
+      "english": "I just finished dinner with my family,",
+      "punjabi": "ਮੈਂ ਅਜੇ ਹੀ ਆਪਣੇ ਪਰਿਵਾਰ ਨਾਲ ਰਾਤ ਦਾ ਖਾਣਾ ਕੀਤਾ ਹੈ,",
+      "transliteration": "Main aje hi apne parivar naal raat da khana kita hai,",
+      "category": "Family Terms",
+      "generated_at": "2026-12-10T10:05:56.394045"
+    },
+    {
+      "english": "My sister borrowed your phone, please forgive her,",
+      "punjabi": "ਮੇਰੀ ਭੈਣ ਨੇ ਤੁਹਾਡਾ ਫੋਨ ਲੈ ਲਿਆ, ਕਿਰਪਾ ਕਰਕੇ ਮਾਫ਼ ਕਰੋ,",
+      "transliteration": "Meri bhen ne tuhadda fon lai liya, kirpa karke maaf karo,",
+      "category": "Family Terms",
+      "generated_at": "2026-12-10T10:05:56.394057"
+    },
+    {
+      "english": "My brother is waiting outside our house,",
+      "punjabi": "ਮੇਰਾ ਭਰਾ ਸਾਡੇ ਘਰ ਦੇ ਬਾਹਰ ਇੰਤਜ਼ਾਰ ਕਰ ਰਿਹਾ ਹੈ,",
+      "transliteration": "Mera bhra saade ghar de bahar intezar kar reha hai,",
+      "category": "Family Terms",
+      "generated_at": "2026-12-10T10:05:56.394058"
     }
   ],
-  "last_updated": "2026-12-10T00:46:29.162145"
+  "last_updated": "2026-12-10T10:05:56.394060"
 }
