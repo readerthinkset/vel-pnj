@@ -3702,7 +3702,28 @@
       "transliteration": "Ik koshish ik vaar, tusi kar sakde ho.",
       "category": "Success",
       "generated_at": "2026-12-10T17:32:28.567357"
+    },
+    {
+      "english": "Can you play that song again, please?",
+      "punjabi": "ਕੀ ਤੁਸੀਂ ਉਹ ਗਾਣਾ ਫਿਰ ਚਲਾ ਸਕਦੇ ਹੋ ਜੀ?",
+      "transliteration": "Ki tuhanu o gaanaa phir chalaa sakde o ji?",
+      "category": "Music",
+      "generated_at": "2026-12-11T03:14:58.086688"
+    },
+    {
+      "english": "What’s the name of this track?",
+      "punjabi": "ਇਸ ਟ੍ਰੈਕ ਦਾ ਨਾਮ ਕੀ ਹੈ?",
+      "transliteration": "Is track da naam ki hai?",
+      "category": "Music",
+      "generated_at": "2026-12-11T03:14:58.086701"
+    },
+    {
+      "english": "This melody is really catchy, wow.",
+      "punjabi": "ਇਹ ਧੁਨ ਬਹੁਤ ਹੀ ਆਕਰਸ਼ਕ ਹੈ, ਵਾਹ!",
+      "transliteration": "Eh dhun bahut hi aakarshak hai, vaah!",
+      "category": "Music",
+      "generated_at": "2026-12-11T03:14:58.086702"
     }
   ],
-  "last_updated": "2026-12-10T17:32:28.567359"
+  "last_updated": "2026-12-11T03:14:58.086704"
 }
