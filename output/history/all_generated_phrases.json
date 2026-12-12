@@ -3765,7 +3765,28 @@
       "transliteration": "Hauḷī hauḷī abhyās nāl asal natījē āundē ne.",
       "category": "Inspiration",
       "generated_at": "2026-12-11T18:54:53.640186"
+    },
+    {
+      "english": "I need this in a different color, please.",
+      "punjabi": "ਮੈਨੂੰ ਇਹ ਵੱਖਰੇ ਰੰਗ ਵਿੱਚ ਚਾਹੀਦਾ ਹੈ ਜੀ।",
+      "transliteration": "Mainu eh vakhre rang vich chahida hai ji.",
+      "category": "Shopping",
+      "generated_at": "2026-12-12T03:10:48.802688"
+    },
+    {
+      "english": "Do you have this in my size?",
+      "punjabi": "ਕੀ ਤੁਹਾਡੇ ਕੋਲ ਮੇਰੇ ਸਾਈਜ਼ ਵਿੱਚ ਹੈ?",
+      "transliteration": "Ki tuhade kol mere size vich hai?",
+      "category": "Shopping",
+      "generated_at": "2026-12-12T03:10:48.802700"
+    },
+    {
+      "english": "What’s the price for this item?",
+      "punjabi": "ਇਸ ਚੀਜ਼ ਦੀ ਕੀਮਤ ਕੀ ਹੈ?",
+      "transliteration": "Es cheez di keemat ki hai?",
+      "category": "Shopping",
+      "generated_at": "2026-12-12T03:10:48.802701"
     }
   ],
-  "last_updated": "2026-12-11T18:54:53.640187"
+  "last_updated": "2026-12-12T03:10:48.802703"
 }
