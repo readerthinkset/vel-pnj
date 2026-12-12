@@ -3786,7 +3786,28 @@
       "transliteration": "Es cheez di keemat ki hai?",
       "category": "Shopping",
       "generated_at": "2026-12-12T03:10:48.802701"
+    },
+    {
+      "english": "I grab water, then head to the kitchen.",
+      "punjabi": "ਮੈਂ ਪਾਣੀ ਲੈਂਦਾ ਹਾਂ, ਫਿਰ ਰਸੋਈ ਵੱਲ ਜਾਂਦਾ ਹਾਂ।",
+      "transliteration": "Main paani lainda haan, phir rasoi val janda haan",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-12T11:37:33.006070"
+    },
+    {
+      "english": "I brush my teeth, slowly and carefully.",
+      "punjabi": "ਮੈਂ ਦੰਦ ਸਾਫ਼ ਕਰਦਾ ਹਾਂ, ਹੌਲੀ ਤੇ ਧਿਆਨ ਨਾਲ।",
+      "transliteration": "Main dant saaf karda haan, haulee te dhyaan naal",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-12T11:37:33.006081"
+    },
+    {
+      "english": "I make my bed, nice and tidy.",
+      "punjabi": "ਮੈਂ ਆਪਣਾ ਬਿਸਤਰਾ ਸਹੀ-ਸੁਥਰਾ ਕਰਦਾ ਹਾਂ।",
+      "transliteration": "Main apna bistra sahi-suthra karda haan",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-12T11:37:33.006083"
     }
   ],
-  "last_updated": "2026-12-12T03:10:48.802703"
+  "last_updated": "2026-12-12T11:37:33.006085"
 }
