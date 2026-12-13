@@ -3849,7 +3849,28 @@
       "transliteration": "Chor! Kirpa karke jaldi madad layi call karo.",
       "category": "Emergency",
       "generated_at": "2026-12-13T01:57:33.993991"
+    },
+    {
+      "english": "Is Wi‑Fi working for you right now?",
+      "punjabi": "ਕੀ ਤੁਹਾਡੇ ਲਈ Wi‑Fi ਚੱਲ ਰਿਹਾ ਹੈ ਹੁਣੇ?",
+      "transliteration": "Ki tuhade layi Wi-FI chal raha hai huney?",
+      "category": "Technology",
+      "generated_at": "2026-12-13T09:23:01.928202"
+    },
+    {
+      "english": "I forgot my password, how to reset?",
+      "punjabi": "ਮੈਨੂੰ ਪਾਸਵਰਡ ਭੁੱਲ ਗਿਆ, ਰੀਸੈੱਟ ਕਿਵੇਂ ਕਰੀਏ?",
+      "transliteration": "Mainu password bhull gaya, reset kivien kariye?",
+      "category": "Technology",
+      "generated_at": "2026-12-13T09:23:01.928215"
+    },
+    {
+      "english": "Can you share the hotspot password?",
+      "punjabi": "ਕੀ ਤੁਸੀਂ ਹੋਟਸਪੌਟ ਦਾ ਪਾਸਵਰਡ ਸ਼ੇਅਰ ਕਰ ਸਕਦੇ ਹੋ?",
+      "transliteration": "Ki tusi hotspot da password share kar sakde ho?",
+      "category": "Technology",
+      "generated_at": "2026-12-13T09:23:01.928216"
     }
   ],
-  "last_updated": "2026-12-13T01:57:33.993993"
+  "last_updated": "2026-12-13T09:23:01.928218"
 }
