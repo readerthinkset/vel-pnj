@@ -3828,7 +3828,28 @@
       "transliteration": "Oh peela dupatta, bahut chamkda hai",
       "category": "Colors",
       "generated_at": "2026-12-12T17:34:26.766048"
+    },
+    {
+      "english": "Fire! Help me, get out now.",
+      "punjabi": "ਅੱਗ ਲੱਗੀ ਹੈ, ਮੇਰੀ ਮਦਦ ਕਰੋ, ਹੁਣੇ ਨਿਕਲੋ।",
+      "transliteration": "Aag lagi hai, meri madad karo, hunne niklo.",
+      "category": "Emergency",
+      "generated_at": "2026-12-13T01:57:33.993977"
+    },
+    {
+      "english": "Call the police, I need help.",
+      "punjabi": "ਪੁਲਿਸ ਨੂੰ ਫੋਨ ਕਰੋ, ਮੈਨੂੰ ਮਦਦ ਚਾਹੀਦੀ ਹੈ।",
+      "transliteration": "Pulis nu fon karo, mainu madad chahidi hai.",
+      "category": "Emergency",
+      "generated_at": "2026-12-13T01:57:33.993989"
+    },
+    {
+      "english": "Thief! Please call for help quickly.",
+      "punjabi": "ਚੋਰ! ਕਿਰਪਾ ਕਰਕੇ ਜਲਦੀ ਮਦਦ ਲਈ ਕਾਲ ਕਰੋ।",
+      "transliteration": "Chor! Kirpa karke jaldi madad layi call karo.",
+      "category": "Emergency",
+      "generated_at": "2026-12-13T01:57:33.993991"
     }
   ],
-  "last_updated": "2026-12-12T17:34:26.766050"
+  "last_updated": "2026-12-13T01:57:33.993993"
 }
