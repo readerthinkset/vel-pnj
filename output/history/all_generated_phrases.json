@@ -3891,7 +3891,28 @@
       "transliteration": "Mainu yakeen hai, main galtiyaan ton sikhaanga.",
       "category": "Self Improvement",
       "generated_at": "2026-12-13T16:54:08.638987"
+    },
+    {
+      "english": "Where are my jeans, please?",
+      "punjabi": "ਮੇਰੇ ਜੀਨਜ਼ ਕਿੱਥੇ ਹਨ, ਕਿਰਪਾ ਕਰਕੇ?",
+      "transliteration": "Mere jeans kithhe han, kirpa karke?",
+      "category": "Clothes",
+      "generated_at": "2026-12-14T01:43:36.080945"
+    },
+    {
+      "english": "I need a bigger size, please.",
+      "punjabi": "ਮੈਨੂੰ ਵੱਡਾ ਸਾਈਜ਼ ਚਾਹੀਦਾ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ।",
+      "transliteration": "Mainu vadda size chahida hai, kirpa karke.",
+      "category": "Clothes",
+      "generated_at": "2026-12-14T01:43:36.080959"
+    },
+    {
+      "english": "That coat is too heavy for me.",
+      "punjabi": "ਉਹ ਕੋਟ ਮੇਰੇ ਲਈ ਬਹੁਤ ਭਾਰੀ ਹੈ।",
+      "transliteration": "Oh coat mere layi bahut bhaari hai.",
+      "category": "Clothes",
+      "generated_at": "2026-12-14T01:43:36.080961"
     }
   ],
-  "last_updated": "2026-12-13T16:54:08.638988"
+  "last_updated": "2026-12-14T01:43:36.080962"
 }
