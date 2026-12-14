@@ -3912,7 +3912,28 @@
       "transliteration": "Oh coat mere layi bahut bhaari hai.",
       "category": "Clothes",
       "generated_at": "2026-12-14T01:43:36.080961"
+    },
+    {
+      "english": "Sunlight warms my hands, suddenly.",
+      "punjabi": "ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਮੇਰੇ ਹੱਥਾਂ ਨੂੰ ਗਰਮ ਕਰਦੀ ਹੈ।",
+      "transliteration": "Sooraj di roshni mere hathaan nu garam kardi hai.",
+      "category": "Nature",
+      "generated_at": "2026-12-14T09:46:58.782622"
+    },
+    {
+      "english": "The sun is hidden behind trees.",
+      "punjabi": "ਸੂਰਜ ਦਰਖ਼ਤਾਂ ਦੇ ਪਿੱਛੇ ਲੁਕਿਆ ਹੈ।",
+      "transliteration": "Sooraj darakhtaan de pichhe lukia hai.",
+      "category": "Nature",
+      "generated_at": "2026-12-14T09:46:58.782638"
+    },
+    {
+      "english": "I can hear crickets in the grass.",
+      "punjabi": "ਮੈਂ ਘਾਹ ਵਿੱਚ ਟੀਂਗਣਾਂ ਦੀ ਆਵਾਜ਼ ਸੁਣਦਾ ਹਾਂ।",
+      "transliteration": "Main ghah vich teen gaan di awaaz sun’da haan.",
+      "category": "Nature",
+      "generated_at": "2026-12-14T09:46:58.782640"
     }
   ],
-  "last_updated": "2026-12-14T01:43:36.080962"
+  "last_updated": "2026-12-14T09:46:58.782642"
 }
