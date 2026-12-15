@@ -3954,7 +3954,28 @@
       "transliteration": "Aaj main apna punjabi bina darde vartiya.",
       "category": "Growth",
       "generated_at": "2026-12-14T18:15:01.951786"
+    },
+    {
+      "english": "I can handle this conversation, today.",
+      "punjabi": "ਮੈਂ ਅੱਜ ਇਹ ਗੱਲਬਾਤ ਸੰਭਾਲ ਸਕਦਾ",
+      "transliteration": "Main aaj eh galbaat sanbhaal sakda/sakdi haan.",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T07:31:46.045420"
+    },
+    {
+      "english": "I’ll keep going, even if it’s messy.",
+      "punjabi": "ਮੈਂ ਜਾਰੀ ਰੱਖਾਂਗਾ",
+      "transliteration": "Main jaari rakhanga/rakhangi, bhaavein gall gadbad hove.",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T07:31:46.045435"
+    },
+    {
+      "english": "My accent will improve, little by little.",
+      "punjabi": "ਮੇਰਾ ਉਚਾਰਨ ਥੋੜ੍ਹਾ ਥੋੜ੍ਹਾ ਸੁਧਰੇਗਾ।",
+      "transliteration": "Mera uchaaran thodda thodda sudhrega.",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T07:31:46.045437"
     }
   ],
-  "last_updated": "2026-12-14T18:15:01.951788"
+  "last_updated": "2026-12-15T07:31:46.045438"
 }
