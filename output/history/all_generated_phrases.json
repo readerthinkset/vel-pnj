@@ -3975,7 +3975,28 @@
       "transliteration": "Mera uchaaran thodda thodda sudhrega.",
       "category": "Confidence",
       "generated_at": "2026-12-15T07:31:46.045437"
+    },
+    {
+      "english": "How’s your day going, my love?",
+      "punjabi": "ਤੇਰਾ ਦਿਨ ਕਿਵੇਂ ਚੱਲ ਰਿਹਾ, ਮੇਰੇ ਪਿਆਰੇ?",
+      "transliteration": "Tera din kiven chal rihā, mere pyāre?",
+      "category": "Relationships",
+      "generated_at": "2026-12-15T15:54:55.161310"
+    },
+    {
+      "english": "I’m thinking of you right now.",
+      "punjabi": "ਮੈਂ ਹੁਣੇ ਤੈਨੂੰ ਸੋਚ ਰਿਹਾ",
+      "transliteration": "Main hunu tainū soch rihā/rihi han.",
+      "category": "Relationships",
+      "generated_at": "2026-12-15T15:54:55.161321"
+    },
+    {
+      "english": "Let’s meet soon, okay?",
+      "punjabi": "ਜਲਦੀ ਮਿਲੀਏ, ਠੀਕ ਹੈ?",
+      "transliteration": "Jaldi milee-ay, theek hai?",
+      "category": "Relationships",
+      "generated_at": "2026-12-15T15:54:55.161322"
     }
   ],
-  "last_updated": "2026-12-15T07:31:46.045438"
+  "last_updated": "2026-12-15T15:54:55.161324"
 }
