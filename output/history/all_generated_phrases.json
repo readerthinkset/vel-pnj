@@ -3996,7 +3996,28 @@
       "transliteration": "Jaldi milee-ay, theek hai?",
       "category": "Relationships",
       "generated_at": "2026-12-15T15:54:55.161322"
+    },
+    {
+      "english": "How’s your fitness today, friend?",
+      "punjabi": "ਅੱਜ ਤੁਹਾਡੀ ਫਿਟਨੈੱਸ ਕਿਵੇਂ ਹੈ, ਦੋਸਤ?",
+      "transliteration": "Ajj tuhāḍī phitnēs kiveṁ hai, dost?",
+      "category": "Sports",
+      "generated_at": "2026-12-15T22:26:53.921857"
+    },
+    {
+      "english": "I’m warming up, don’t start yet.",
+      "punjabi": "ਮੈਂ ਵਾਰਮ-ਅੱਪ ਕਰ ਰਿਹਾ ਹਾਂ, ਹੁਣ ਨਾ ਸ਼ੁਰੂ ਕਰੋ।",
+      "transliteration": "Maiṁ varm-ap kar rihā hāṁ, hun na shurū karo.",
+      "category": "Sports",
+      "generated_at": "2026-12-15T22:26:53.921870"
+    },
+    {
+      "english": "Move to the sideline, please.",
+      "punjabi": "ਕਿਰਪਾ ਕਰਕੇ ਸਾਈਡਲਾਈਨ ਵੱਲ ਚੱਲੋ।",
+      "transliteration": "Kirpā karke sāidalāin val̤ chal̤o.",
+      "category": "Sports",
+      "generated_at": "2026-12-15T22:26:53.921872"
     }
   ],
-  "last_updated": "2026-12-15T15:54:55.161324"
+  "last_updated": "2026-12-15T22:26:53.921873"
 }
