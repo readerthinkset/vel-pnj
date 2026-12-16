@@ -4059,7 +4059,28 @@
       "transliteration": "Shaayad patthar varsn, bachche, andar raho.",
       "category": "Weather",
       "generated_at": "2026-12-16T09:41:08.078677"
+    },
+    {
+      "english": "Hi! Great to meet you today.",
+      "punjabi": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਅੱਜ ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਖੁਸ਼ੀ ਹੋਈ।",
+      "transliteration": "Sat Sri Akal! Aaj tuhanuṁ mil ke khushi hoi.",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T13:52:38.641262"
+    },
+    {
+      "english": "Good morning, hope you’re doing fine.",
+      "punjabi": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਉਮੀਦ ਹੈ ਤੁਸੀਂ ਠੀਕ ਹੋ।",
+      "transliteration": "Sat Sri Akal, umeed hai tusiṁ theek ho.",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T13:52:38.641279"
+    },
+    {
+      "english": "Hey, how’s your day going so far?",
+      "punjabi": "ਹੈਲੋ, ਹੁਣ ਤੱਕ ਦਿਨ ਕਿਵੇਂ ਜਾ ਰਿਹਾ ਹੈ?",
+      "transliteration": "Hello, hun tak din kiveṁ ja rihā hai?",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T13:52:38.641281"
     }
   ],
-  "last_updated": "2026-12-16T09:41:08.078680"
+  "last_updated": "2026-12-16T13:52:38.641283"
 }
