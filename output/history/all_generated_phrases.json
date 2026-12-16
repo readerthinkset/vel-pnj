@@ -4080,7 +4080,28 @@
       "transliteration": "Hello, hun tak din kiveṁ ja rihā hai?",
       "category": "Greetings",
       "generated_at": "2026-12-16T13:52:38.641281"
+    },
+    {
+      "english": "What’s today’s special, in the kitchen?",
+      "punjabi": "ਅੱਜ ਕੀ ਖਾਸ ਬਣਦਾ ਹੈ?",
+      "transliteration": "Aaj ki khaas banta hai?",
+      "category": "Food",
+      "generated_at": "2026-12-16T19:52:22.836602"
+    },
+    {
+      "english": "I want something vegetarian, please.",
+      "punjabi": "ਮੈਨੂੰ ਕੁਝ ਸ਼ਾਕਾਹਾਰੀ ਚਾਹੀਦਾ ਹੈ ਜੀ।",
+      "transliteration": "Mainu kujh shaakaahaari chahida hai ji.",
+      "category": "Food",
+      "generated_at": "2026-12-16T19:52:22.836614"
+    },
+    {
+      "english": "Please pack my leftovers, to go.",
+      "punjabi": "ਮੇਰਾ ਬਚਿਆ ਹੋਇਆ ਖਾਣਾ ਪੈਕ ਕਰ ਦਿਓ ਜੀ।",
+      "transliteration": "Mera bachya hoya khaanā pack kar deo ji.",
+      "category": "Food",
+      "generated_at": "2026-12-16T19:52:22.836616"
     }
   ],
-  "last_updated": "2026-12-16T13:52:38.641283"
+  "last_updated": "2026-12-16T19:52:22.836617"
 }
