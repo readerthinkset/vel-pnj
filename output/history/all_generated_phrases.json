@@ -4038,7 +4038,28 @@
       "transliteration": "Mainu laggda hai, chhe ton thoṛha paar hai.",
       "category": "Time",
       "generated_at": "2026-12-16T04:44:10.983926"
+    },
+    {
+      "english": "The rain stopped, finally, thank goodness.",
+      "punjabi": "ਮੀਂਹ ਰੁੱਕ ਗਿਆ, ਆਖ਼ਿਰਕਾਰ, ਸ਼ੁਕਰ ਹੈ।",
+      "transliteration": "Meenh rukk gaya, aakhirkaar, shukar hai.",
+      "category": "Weather",
+      "generated_at": "2026-12-16T09:41:08.078664"
+    },
+    {
+      "english": "The sun is strong today, watch out.",
+      "punjabi": "ਅੱਜ ਧੁੱਪ ਬਹੁਤ ਤੇਜ਼ ਹੈ, ਧਿਆਨ ਰੱਖੋ।",
+      "transliteration": "Aaj dhoop bohat tez hai, dhyaan rakho.",
+      "category": "Weather",
+      "generated_at": "2026-12-16T09:41:08.078675"
+    },
+    {
+      "english": "It might hail, kids, stay inside.",
+      "punjabi": "ਸ਼ਾਇਦ ਪੱਥਰ ਵਰਸਣ, ਬੱਚੇ, ਅੰਦਰ ਰਹੋ।",
+      "transliteration": "Shaayad patthar varsn, bachche, andar raho.",
+      "category": "Weather",
+      "generated_at": "2026-12-16T09:41:08.078677"
     }
   ],
-  "last_updated": "2026-12-16T04:44:10.983928"
+  "last_updated": "2026-12-16T09:41:08.078680"
 }
