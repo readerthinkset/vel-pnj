@@ -4017,7 +4017,28 @@
       "transliteration": "Kirpā karke sāidalāin val̤ chal̤o.",
       "category": "Sports",
       "generated_at": "2026-12-15T22:26:53.921872"
+    },
+    {
+      "english": "Do you know the time, please?",
+      "punjabi": "ਕੀ ਤੁਹਾਨੂੰ ਸਮਾਂ ਪਤਾ ਹੈ, ਜੀ?",
+      "transliteration": "Ki tuhanu samā̃ pata hai, ji?",
+      "category": "Time",
+      "generated_at": "2026-12-16T04:44:10.983913"
+    },
+    {
+      "english": "Tell me the time, please.",
+      "punjabi": "ਮੈਨੂੰ ਸਮਾਂ ਦੱਸੋ, ਜੀ।",
+      "transliteration": "Mainu samā̃ dasso, ji.",
+      "category": "Time",
+      "generated_at": "2026-12-16T04:44:10.983924"
+    },
+    {
+      "english": "It’s just past six, I think.",
+      "punjabi": "ਮੈਨੂੰ ਲੱਗਦਾ ਹੈ, ਛੇ ਤੋਂ ਥੋੜ੍ਹਾ ਪਾਰ ਹੈ।",
+      "transliteration": "Mainu laggda hai, chhe ton thoṛha paar hai.",
+      "category": "Time",
+      "generated_at": "2026-12-16T04:44:10.983926"
     }
   ],
-  "last_updated": "2026-12-15T22:26:53.921873"
+  "last_updated": "2026-12-16T04:44:10.983928"
 }
