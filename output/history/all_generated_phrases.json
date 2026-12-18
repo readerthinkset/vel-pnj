@@ -4206,7 +4206,28 @@
       "transliteration": "Saavadhaan, billi fisal ke bahar ja rahi hai.",
       "category": "Animals",
       "generated_at": "2026-12-18T09:00:38.464873"
+    },
+    {
+      "english": "I’ll take one more sandwich, please.",
+      "punjabi": "ਮੈਂ ਇੱਕ ਹੋਰ ਸੈਂਡਵਿਚ ਲੈ ਲਵਾਂ ਜੀ, ਕਿਰਪਾ ਕਰਕੇ।",
+      "transliteration": "Main ik hor sandwich le lavaan ji, kirpa karke.",
+      "category": "Numbers",
+      "generated_at": "2026-12-18T16:10:23.636844"
+    },
+    {
+      "english": "Can I get two sodas, please?",
+      "punjabi": "ਕੀ ਮੈਂ ਦੋ ਸੋਡਾ ਲੈ ਸਕਦਾ ਹਾਂ, ਕਿਰਪਾ ਕਰਕੇ?",
+      "transliteration": "Ki main do soda lai sakda haan, kirpa karke?",
+      "category": "Numbers",
+      "generated_at": "2026-12-18T16:10:23.636855"
+    },
+    {
+      "english": "Please bring four napkins for us.",
+      "punjabi": "ਕਿਰਪਾ ਕਰਕੇ ਸਾਡੇ ਲਈ ਚਾਰ ਨੈਪਕਿਨ ਲਿਆਓ।",
+      "transliteration": "Kirpa karke saade layi chaar napkin lyaao.",
+      "category": "Numbers",
+      "generated_at": "2026-12-18T16:10:23.636857"
     }
   ],
-  "last_updated": "2026-12-18T09:00:38.464874"
+  "last_updated": "2026-12-18T16:10:23.636859"
 }
