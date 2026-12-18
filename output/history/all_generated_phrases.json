@@ -4185,7 +4185,28 @@
       "transliteration": "Akhāṁ nū āram devō, bināṁ jaldī",
       "category": "Mindfulness",
       "generated_at": "2026-12-18T01:06:47.282233"
+    },
+    {
+      "english": "That dog is wagging its tail, happily.",
+      "punjabi": "ਉਹ ਕੁਤਾ ਆਪਣੀ ਪੂੰਛ ਹਿਲਾ ਰਿਹਾ ਹੈ, ਖੁਸ਼ੀ ਨਾਲ।",
+      "transliteration": "Uh kutta apni ponch hila reha hai, khushi naal.",
+      "category": "Animals",
+      "generated_at": "2026-12-18T09:00:38.464859"
+    },
+    {
+      "english": "The kitten is hiding behind the curtain.",
+      "punjabi": "ਬਿੱਲੀ ਦਾ ਬੱਚਾ ਪਰਦੇ ਦੇ ਪਿੱਛੇ ਲੁਕਿਆ ਹੋਇਆ ਹੈ।",
+      "transliteration": "Billi da baccha parade de pichhe lukia hoya hai.",
+      "category": "Animals",
+      "generated_at": "2026-12-18T09:00:38.464872"
+    },
+    {
+      "english": "Watch out, the cat is slipping out.",
+      "punjabi": "ਸਾਵਧਾਨ, ਬਿੱਲੀ ਫਿਸਲ ਕੇ ਬਾਹਰ ਜਾ ਰਹੀ ਹੈ।",
+      "transliteration": "Saavadhaan, billi fisal ke bahar ja rahi hai.",
+      "category": "Animals",
+      "generated_at": "2026-12-18T09:00:38.464873"
     }
   ],
-  "last_updated": "2026-12-18T01:06:47.282235"
+  "last_updated": "2026-12-18T09:00:38.464874"
 }
