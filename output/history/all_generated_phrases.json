@@ -4269,7 +4269,28 @@
       "transliteration": "Ajj main rachnatmak shortcut chahunda haan.",
       "category": "Creativity",
       "generated_at": "2026-12-19T08:49:11.113229"
+    },
+    {
+      "english": "I feel confident about my choice.",
+      "punjabi": "ਮੈਨੂੰ ਆਪਣੀ ਚੋਣ 'ਤੇ ਭਰੋਸਾ ਹੈ।",
+      "transliteration": "Mainu apni chon te bharosa hai",
+      "category": "Feelings",
+      "generated_at": "2026-12-19T15:26:54.168301"
+    },
+    {
+      "english": "Right now, I feel a bit hopeful.",
+      "punjabi": "ਹਾਲੇ ਵੇਲੇ, ਮੈਨੂੰ ਕੁਝ ਆਸ ਹੈ।",
+      "transliteration": "Halee vele, mainu kucch aas hai",
+      "category": "Feelings",
+      "generated_at": "2026-12-19T15:26:54.168316"
+    },
+    {
+      "english": "I’m feeling worried about my parents.",
+      "punjabi": "ਮੈਨੂੰ ਆਪਣੇ ਮਾਪਿਆਂ ਦੀ ਚਿੰਤਾ ਹੈ।",
+      "transliteration": "Mainu apne maapeyan di chinta hai",
+      "category": "Feelings",
+      "generated_at": "2026-12-19T15:26:54.168317"
     }
   ],
-  "last_updated": "2026-12-19T08:49:11.113231"
+  "last_updated": "2026-12-19T15:26:54.168319"
 }
