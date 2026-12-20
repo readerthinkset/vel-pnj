@@ -4311,7 +4311,28 @@
       "transliteration": "Ki tusi eh mere layi likh diongay?",
       "category": "Purpose",
       "generated_at": "2026-12-20T00:17:23.249251"
+    },
+    {
+      "english": "Can you show my transaction history, please?",
+      "punjabi": "ਕੀ ਤੁਸੀਂ ਮੇਰਾ ਲੈਣ-ਦੇਣ ਇਤਿਹਾਸ ਦਿਖਾ ਸਕਦੇ ਹੋ, ਕਿਰਪਾ ਕਰਕੇ?",
+      "transliteration": "Ki tusi mera len-den itihas dikha sakde ho, kirpa karke?",
+      "category": "Finance",
+      "generated_at": "2026-12-20T08:54:39.067332"
+    },
+    {
+      "english": "Is this charge correct, or is it wrong?",
+      "punjabi": "ਕੀ ਇਹ ਚਾਰਜ ਸਹੀ ਹੈ, ਜਾਂ ਗਲਤ?",
+      "transliteration": "Ki eh charge sahi hai, ja galat?",
+      "category": "Finance",
+      "generated_at": "2026-12-20T08:54:39.067347"
+    },
+    {
+      "english": "I want to lock in a better rate.",
+      "punjabi": "ਮੈਂ ਵਧੀਆ ਰੇਟ ਪੱਕਾ ਕਰਨਾ ਚਾਹੁੰਦਾ ਹਾਂ।",
+      "transliteration": "Main vadhia ret pakka karna chahunda han.",
+      "category": "Finance",
+      "generated_at": "2026-12-20T08:54:39.067348"
     }
   ],
-  "last_updated": "2026-12-20T00:17:23.249252"
+  "last_updated": "2026-12-20T08:54:39.067350"
 }
