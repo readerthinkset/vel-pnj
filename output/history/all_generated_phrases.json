@@ -4290,7 +4290,28 @@
       "transliteration": "Mainu apne maapeyan di chinta hai",
       "category": "Feelings",
       "generated_at": "2026-12-19T15:26:54.168317"
+    },
+    {
+      "english": "I’m heading to work now, sorry.",
+      "punjabi": "ਮੈਂ ਹੁਣ ਕੰਮ ਨੂੰ ਜਾ ਰਿਹਾ ਹਾਂ, ਮਾਫ ਕਰਨਾ।",
+      "transliteration": "Main hun kamm nu ja reha haan, maaf karna.",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T00:17:23.249236"
+    },
+    {
+      "english": "Where should I stand, please?",
+      "punjabi": "ਮੈਂ ਕਿੱਥੇ ਖੜ੍ਹਾ ਹੋਵਾਂ, ਕਿਰਪਾ ਕਰਕੇ?",
+      "transliteration": "Main kithe kharha hovan, kirpa karke?",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T00:17:23.249250"
+    },
+    {
+      "english": "Could you write that down for me?",
+      "punjabi": "ਕੀ ਤੁਸੀਂ ਇਹ ਮੇਰੇ ਲਈ ਲਿਖ ਦਿਓਗੇ?",
+      "transliteration": "Ki tusi eh mere layi likh diongay?",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T00:17:23.249251"
     }
   ],
-  "last_updated": "2026-12-19T15:26:54.168319"
+  "last_updated": "2026-12-20T00:17:23.249252"
 }
