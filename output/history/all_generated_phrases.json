@@ -4500,7 +4500,28 @@
       "transliteration": "Thoda hor thehro, tusi sikh lavoge.",
       "category": "Perseverance",
       "generated_at": "2026-12-23T01:52:47.873835"
+    },
+    {
+      "english": "I’ll join in five minutes, okay?",
+      "punjabi": "ਮੈਂ ਪੰਜ ਮਿੰਟ ਵਿੱਚ ਜੁੜਾਂਗਾ, ਠੀਕ ਹੈ?",
+      "transliteration": "Main paanch minat vich judanga, theek hai?",
+      "category": "Work",
+      "generated_at": "2026-12-23T09:24:45.867165"
+    },
+    {
+      "english": "Let’s review the agenda together, quickly.",
+      "punjabi": "ਚਲੋ ਐਜੈਂਡਾ ਇਕੱਠੇ ਵੇਖੀਏ, ਜਲਦੀ।",
+      "transliteration": "Chalo agenda ikathe vekhiye, jaldi.",
+      "category": "Work",
+      "generated_at": "2026-12-23T09:24:45.867181"
+    },
+    {
+      "english": "I need your input before we decide.",
+      "punjabi": "ਫੈਸਲਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਮੈਨੂੰ ਤੁਹਾਡੀ ਰਾਏ ਚਾਹੀਦੀ ਹੈ।",
+      "transliteration": "Faisla karan ton pehla mainu tuhadi rai chahidi hai.",
+      "category": "Work",
+      "generated_at": "2026-12-23T09:24:45.867182"
     }
   ],
-  "last_updated": "2026-12-23T01:52:47.873837"
+  "last_updated": "2026-12-23T09:24:45.867183"
 }
