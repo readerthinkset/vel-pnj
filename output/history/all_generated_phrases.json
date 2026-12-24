@@ -4563,7 +4563,28 @@
       "transliteration": "Pair pakke rakho, phir aaram karo.",
       "category": "Balance",
       "generated_at": "2026-12-24T02:03:56.565498"
+    },
+    {
+      "english": "Where is the checkout counter, please?",
+      "punjabi": "ਚੈਕਆਉਟ ਕਾਊਂਟਰ ਕਿੱਥੇ ਹੈ ਜੀ?",
+      "transliteration": "Checkaaut kauntar kithhe hai ji",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T09:40:55.536682"
+    },
+    {
+      "english": "I’d like to buy this today.",
+      "punjabi": "ਮੈਂ ਇਹ ਅੱਜ ਖਰੀਦਣਾ ਚਾਹੁੰਦਾ ਹਾਂ ਜੀ।",
+      "transliteration": "Main eh ajj kharidna chahunda han ji",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T09:40:55.536696"
+    },
+    {
+      "english": "Do you have it in black?",
+      "punjabi": "ਕੀ ਇਹ ਕਾਲੇ ਰੰਗ ਵਿੱਚ ਹੈ?",
+      "transliteration": "Ki eh kale rang vich hai",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T09:40:55.536698"
     }
   ],
-  "last_updated": "2026-12-24T02:03:56.565501"
+  "last_updated": "2026-12-24T09:40:55.536700"
 }
