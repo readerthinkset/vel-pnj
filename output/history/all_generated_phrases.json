@@ -4584,7 +4584,28 @@
       "transliteration": "Ki eh kale rang vich hai",
       "category": "Shopping",
       "generated_at": "2026-12-24T09:40:55.536698"
+    },
+    {
+      "english": "Keep going, you’re improving every day.",
+      "punjabi": "ਚੱਲਦੇ ਰਹੋ, ਤੁਸੀਂ ਹਰ ਦਿਨ ਸੁਧਰ ਰਹੇ ਹੋ।",
+      "transliteration": "Chalde raho, tusi har din sudhar rahe ho",
+      "category": "Success",
+      "generated_at": "2026-12-24T17:12:47.987639"
+    },
+    {
+      "english": "You’re learning fast, trust the process.",
+      "punjabi": "ਤੁਸੀਂ ਤੇਜ਼ ਸਿੱਖ ਰਹੇ ਹੋ, ਪ੍ਰਕਿਰਿਆ ਤੇ ਭਰੋਸਾ ਕਰੋ।",
+      "transliteration": "Tusi tez sikh rahe ho, prakriya te bharosa karo",
+      "category": "Success",
+      "generated_at": "2026-12-24T17:12:47.987653"
+    },
+    {
+      "english": "Be proud of your progress, today.",
+      "punjabi": "ਆਪਣੀ ਤਰੱਕੀ 'ਤੇ ਅੱਜ ਮਾਣ ਕਰੋ।",
+      "transliteration": "Apni tarakki te aaj maan karo",
+      "category": "Success",
+      "generated_at": "2026-12-24T17:12:47.987654"
     }
   ],
-  "last_updated": "2026-12-24T09:40:55.536700"
+  "last_updated": "2026-12-24T17:12:47.987656"
 }
