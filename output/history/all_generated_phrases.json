@@ -4542,7 +4542,28 @@
       "transliteration": "Assi langar vanda de haan, sab ikkatthe khaan de haan.",
       "category": "Culture",
       "generated_at": "2026-12-23T17:10:48.484411"
+    },
+    {
+      "english": "Breathe out, steady your stance.",
+      "punjabi": "ਸਾਹ ਬਾਹਰ ਕੱਢੋ, ਆਪਣੀ ਪੋਜ਼ੀਸ਼ਨ ਸਥਿਰ ਕਰੋ।",
+      "transliteration": "Saah baahar kaddo, apni position sthir karo.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T02:03:56.565484"
+    },
+    {
+      "english": "Feel the ground, take small steps.",
+      "punjabi": "ਜ਼ਮੀਨ ਮਹਿਸੂਸ ਕਰੋ, ਹੌਲੀ-ਹੌਲੀ ਛੋਟੇ ਕਦਮ ਲਓ।",
+      "transliteration": "Zameen mehsoos karo, haule-haule chhote kadam lao.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T02:03:56.565496"
+    },
+    {
+      "english": "Plant your feet, then relax.",
+      "punjabi": "ਪੈਰ ਪੱਕੇ ਰੱਖੋ, ਫਿਰ ਆਰਾਮ ਕਰੋ।",
+      "transliteration": "Pair pakke rakho, phir aaram karo.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T02:03:56.565498"
     }
   ],
-  "last_updated": "2026-12-23T17:10:48.484413"
+  "last_updated": "2026-12-24T02:03:56.565501"
 }
