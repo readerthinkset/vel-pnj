@@ -4647,7 +4647,28 @@
       "transliteration": "Mainu eh shabd haale nahi samajh aaya.",
       "category": "Education",
       "generated_at": "2026-12-25T09:43:39.083164"
+    },
+    {
+      "english": "Where can I get Punjabi thali?",
+      "punjabi": "ਪੰਜਾਬੀ ਥਾਲੀ ਕਿੱਥੇ ਮਿਲਦੀ ਹੈ?",
+      "transliteration": "Pindaabi thali kithhe mildi hai?",
+      "category": "Food",
+      "generated_at": "2026-12-25T17:11:29.120054"
+    },
+    {
+      "english": "I’ll take one more paratha, please.",
+      "punjabi": "ਮੈਨੂੰ ਇੱਕ ਹੋਰ ਪਰਾਂਠਾ ਦੇ ਦਿਓ ਜੀ।",
+      "transliteration": "Mainu ik hor paratha de dio ji",
+      "category": "Food",
+      "generated_at": "2026-12-25T17:11:29.120069"
+    },
+    {
+      "english": "Is there any mango pickle today?",
+      "punjabi": "ਅੱਜ ਮੰਗੋ ਅਚਾਰ ਹੈ?",
+      "transliteration": "Ajj mango achar hai?",
+      "category": "Food",
+      "generated_at": "2026-12-25T17:11:29.120071"
     }
   ],
-  "last_updated": "2026-12-25T09:43:39.083166"
+  "last_updated": "2026-12-25T17:11:29.120073"
 }
