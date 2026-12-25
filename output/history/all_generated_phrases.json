@@ -4605,7 +4605,28 @@
       "transliteration": "Apni tarakki te aaj maan karo",
       "category": "Success",
       "generated_at": "2026-12-24T17:12:47.987654"
+    },
+    {
+      "english": "I’m getting used to new sounds, now.",
+      "punjabi": "ਮੈਂ ਹੁਣ ਨਵੀਆਂ ਆਵਾਜ਼ਾਂ ਨਾਲ ਆਦੀ ਹੋ ਰਿਹਾ ਹਾਂ।",
+      "transliteration": "Main hun naviyaan awaazan naal aadat ho reha haan.",
+      "category": "Growth",
+      "generated_at": "2026-12-25T01:59:32.407617"
+    },
+    {
+      "english": "I made a mistake, and kept going.",
+      "punjabi": "ਮੈਂ ਗਲਤੀ ਕੀਤੀ, ਪਰ ਅੱਗੇ ਵਧਿਆ।",
+      "transliteration": "Main galti kiti, par agge vadhya.",
+      "category": "Growth",
+      "generated_at": "2026-12-25T01:59:32.407628"
+    },
+    {
+      "english": "Asking helps me remember better, honestly.",
+      "punjabi": "ਸਵਾਲ ਪੁੱਛਣਾ ਮੈਨੂੰ ਵਧੀਆ ਯਾਦ ਕਰਵਾਂਦਾ ਹੈ, ਸੱਚਮੁੱਚ।",
+      "transliteration": "Sawal puchhna mainu vadhia yaad karaunda hai, sach-much.",
+      "category": "Growth",
+      "generated_at": "2026-12-25T01:59:32.407630"
     }
   ],
-  "last_updated": "2026-12-24T17:12:47.987656"
+  "last_updated": "2026-12-25T01:59:32.407632"
 }
