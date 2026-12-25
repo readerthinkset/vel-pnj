@@ -4626,7 +4626,28 @@
       "transliteration": "Sawal puchhna mainu vadhia yaad karaunda hai, sach-much.",
       "category": "Growth",
       "generated_at": "2026-12-25T01:59:32.407630"
+    },
+    {
+      "english": "I’m learning Punjabi, step by step.",
+      "punjabi": "ਮੈਂ ਪੰਜਾਬੀ ਸਿੱਖ ਰਿਹਾ",
+      "transliteration": "Main punjabi seekh raha/rahi haan, haulee-haulee.",
+      "category": "Education",
+      "generated_at": "2026-12-25T09:43:39.083148"
+    },
+    {
+      "english": "Let’s review what we did yesterday.",
+      "punjabi": "ਆਓ, ਕੱਲ੍ਹ ਜੋ ਪੜ੍ਹਿਆ ਸੀ, ਦੇਖੀਏ।",
+      "transliteration": "Aao, kal jo padhya si, dekhiye.",
+      "category": "Education",
+      "generated_at": "2026-12-25T09:43:39.083163"
+    },
+    {
+      "english": "I don’t understand this word yet.",
+      "punjabi": "ਮੈਨੂੰ ਇਹ ਸ਼ਬਦ ਹਾਲੇ ਨਹੀਂ ਸਮਝ ਆਇਆ।",
+      "transliteration": "Mainu eh shabd haale nahi samajh aaya.",
+      "category": "Education",
+      "generated_at": "2026-12-25T09:43:39.083164"
     }
   ],
-  "last_updated": "2026-12-25T01:59:32.407632"
+  "last_updated": "2026-12-25T09:43:39.083166"
 }
