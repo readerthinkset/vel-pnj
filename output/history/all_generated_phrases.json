@@ -4689,7 +4689,28 @@
       "transliteration": "Main ਪਰਦੇ kholda haan, roshni andar aave.",
       "category": "Daily Routine",
       "generated_at": "2026-12-26T01:55:52.547327"
+    },
+    {
+      "english": "Please bring me a fresh shirt.",
+      "punjabi": "ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਤਾਜ਼ਾ ਕਮੀਜ਼ ਦਿਓ।",
+      "transliteration": "Kirpā karke mainū tāzā kamīz deo",
+      "category": "Clothes",
+      "generated_at": "2026-12-26T09:16:50.027999"
+    },
+    {
+      "english": "This sweater feels too itchy.",
+      "punjabi": "ਇਹ ਸਵੈਟਰ ਬਹੁਤ ਖੁਜਲਾਉਂਦਾ ਹੈ।",
+      "transliteration": "Ih sweater bahut khujlāundā hai",
+      "category": "Clothes",
+      "generated_at": "2026-12-26T09:16:50.028011"
+    },
+    {
+      "english": "Where can I find a cap?",
+      "punjabi": "ਮੈਨੂੰ ਕੈਪ ਕਿੱਥੇ ਮਿਲੇਗੀ?",
+      "transliteration": "Mainū cap kithē milēgī",
+      "category": "Clothes",
+      "generated_at": "2026-12-26T09:16:50.028013"
     }
   ],
-  "last_updated": "2026-12-26T01:55:52.547329"
+  "last_updated": "2026-12-26T09:16:50.028016"
 }
