@@ -4668,7 +4668,28 @@
       "transliteration": "Ajj mango achar hai?",
       "category": "Food",
       "generated_at": "2026-12-25T17:11:29.120071"
+    },
+    {
+      "english": "I wake up, then check my phone.",
+      "punjabi": "ਮੈਂ ਉੱਠਦਾ ਹਾਂ, ਫਿਰ ਆਪਣਾ ਫੋਨ ਦੇਖਦਾ ਹਾਂ।",
+      "transliteration": "Main uthda han, phir apna fon dekhda han.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T01:55:52.547307"
+    },
+    {
+      "english": "I drink water, and feel refreshed.",
+      "punjabi": "ਮੈਂ ਪਾਣੀ ਪੀਂਦਾ ਹਾਂ, ਤੇ ਤਾਜ਼ਾ ਮਹਿਸੂਸ ਕਰਦਾ ਹਾਂ।",
+      "transliteration": "Main paani peenda haan, te taaza mehsoos karda haan.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T01:55:52.547324"
+    },
+    {
+      "english": "I open the curtains, letting light in.",
+      "punjabi": "ਮੈਂ ਪਰਦੇ ਖੋਲ੍ਹਦਾ ਹਾਂ, ਰੌਸ਼ਨੀ ਅੰਦਰ ਆਵੇ।",
+      "transliteration": "Main ਪਰਦੇ kholda haan, roshni andar aave.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T01:55:52.547327"
     }
   ],
-  "last_updated": "2026-12-25T17:11:29.120073"
+  "last_updated": "2026-12-26T01:55:52.547329"
 }
