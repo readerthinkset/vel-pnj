@@ -4731,7 +4731,28 @@
       "transliteration": "Aaj layi dhanvaad, mainu khushi hundi hai.",
       "category": "Happiness",
       "generated_at": "2026-12-26T16:13:06.201090"
+    },
+    {
+      "english": "Sorry, what time is it now, please?",
+      "punjabi": "ਮਾਫ਼ ਕਰਨਾ, ਹੁਣ ਕਿੰਨੇ ਵਜੇ ਹਨ?",
+      "transliteration": "Maaf karnā, hun kinne vaje han?",
+      "category": "Time",
+      "generated_at": "2026-12-27T01:07:08.337254"
+    },
+    {
+      "english": "Is it later than seven o’clock?",
+      "punjabi": "ਕੀ ਸੱਤ ਵਜੇ ਤੋਂ ਬਾਅਦ ਹੋ ਗਿਆ ਹੈ?",
+      "transliteration": "Ki satt vaje ton baad ho giya hai?",
+      "category": "Time",
+      "generated_at": "2026-12-27T01:07:08.337270"
+    },
+    {
+      "english": "I think it’s about eight, right?",
+      "punjabi": "ਮੈਨੂੰ ਲੱਗਦਾ ਹੈ ਇਹ ਲਗਭਗ ਅੱਠ ਵਜੇ ਹੈ, ਹੈ ਨਾ?",
+      "transliteration": "Mainu lagda ae eh lagbhag ath vaje hai, hai naa?",
+      "category": "Time",
+      "generated_at": "2026-12-27T01:07:08.337272"
     }
   ],
-  "last_updated": "2026-12-26T16:13:06.201092"
+  "last_updated": "2026-12-27T01:07:08.337274"
 }
