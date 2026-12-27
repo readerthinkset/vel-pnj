@@ -4752,7 +4752,28 @@
       "transliteration": "Mainu lagda ae eh lagbhag ath vaje hai, hai naa?",
       "category": "Time",
       "generated_at": "2026-12-27T01:07:08.337272"
+    },
+    {
+      "english": "Good morning, how are you?",
+      "punjabi": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+      "transliteration": "Sat Sri Akal, tusi kiven ho?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-27T09:40:50.076170"
+    },
+    {
+      "english": "Today is my day off.",
+      "punjabi": "ਅੱਜ ਮੇਰੀ ਛੁੱਟੀ ਹੈ।",
+      "transliteration": "Ajj meri chhutti hai.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-27T09:40:50.076186"
+    },
+    {
+      "english": "I’m going to the market.",
+      "punjabi": "ਮੈਂ ਬਾਜ਼ਾਰ ਜਾ ਰਿਹਾ ਹਾਂ।",
+      "transliteration": "Main bazar ja reha haan.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-27T09:40:50.076187"
     }
   ],
-  "last_updated": "2026-12-27T01:07:08.337274"
+  "last_updated": "2026-12-27T09:40:50.076189"
 }
