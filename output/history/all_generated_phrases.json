@@ -4857,7 +4857,28 @@
       "transliteration": "Main chhote ton shuru karanga, te jaari rakhanga",
       "category": "Confidence",
       "generated_at": "2026-12-28T20:44:11.113326"
+    },
+    {
+      "english": "What platform is the bus for?",
+      "punjabi": "ਬੱਸ ਕਿਸ ਪਲੇਟਫਾਰਮ ਲਈ ਹੈ?",
+      "transliteration": "Bass kis platform layi hai?",
+      "category": "Travel",
+      "generated_at": "2026-12-29T04:05:03.288502"
+    },
+    {
+      "english": "I’d like to buy a day pass.",
+      "punjabi": "ਮੈਂ ਦਿਨ ਦਾ ਪਾਸ ਲੈਣਾ ਚਾਹੁੰਦਾ ਹਾਂ।",
+      "transliteration": "Main din da pass lena chaunda haan.",
+      "category": "Travel",
+      "generated_at": "2026-12-29T04:05:03.288515"
+    },
+    {
+      "english": "Is there Wi-Fi on this bus?",
+      "punjabi": "ਕੀ ਇਸ ਬੱਸ ਵਿੱਚ ਵਾਈ-ਫਾਈ ਹੈ?",
+      "transliteration": "Ki is bass vich waai-faai hai?",
+      "category": "Travel",
+      "generated_at": "2026-12-29T04:05:03.288517"
     }
   ],
-  "last_updated": "2026-12-28T20:44:11.113328"
+  "last_updated": "2026-12-29T04:05:03.288519"
 }
