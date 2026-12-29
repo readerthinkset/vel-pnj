@@ -4878,7 +4878,28 @@
       "transliteration": "Ki is bass vich waai-faai hai?",
       "category": "Travel",
       "generated_at": "2026-12-29T04:05:03.288517"
+    },
+    {
+      "english": "Where can I pay my bill today?",
+      "punjabi": "ਮੈਂ ਆਪਣਾ ਬਿੱਲ ਅੱਜ ਕਿੱਥੇ ਭਰਾਂ?",
+      "transliteration": "Main apna bill aaj kithe bharaan?",
+      "category": "Finance",
+      "generated_at": "2026-12-29T10:17:34.714006"
+    },
+    {
+      "english": "I’d like to add this expense.",
+      "punjabi": "ਮੈਂ ਇਹ ਖਰਚਾ ਜੋੜਣਾ ਚਾਹੁੰਦਾ ਹਾਂ।",
+      "transliteration": "Main eh kharcha jorna chaunda haan.",
+      "category": "Finance",
+      "generated_at": "2026-12-29T10:17:34.714017"
+    },
+    {
+      "english": "Is there a fee for international transfer?",
+      "punjabi": "ਕੀ ਅੰਤਰਰਾਸ਼ਟਰੀ ਟ੍ਰਾਂਸਫਰ ਲਈ ਫੀਸ ਹੈ?",
+      "transliteration": "Ki antarashtri transfer layi fees hai?",
+      "category": "Finance",
+      "generated_at": "2026-12-29T10:17:34.714019"
     }
   ],
-  "last_updated": "2026-12-29T04:05:03.288519"
+  "last_updated": "2026-12-29T10:17:34.714021"
 }
