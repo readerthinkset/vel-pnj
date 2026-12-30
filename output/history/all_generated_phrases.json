@@ -4920,7 +4920,28 @@
       "transliteration": "Sab kujh mere layi ban reha hai.",
       "category": "Joy",
       "generated_at": "2026-12-29T17:51:53.853634"
+    },
+    {
+      "english": "I’m hoping to get directions, please.",
+      "punjabi": "ਮੈਨੂੰ ਰਾਹਦਾਰੀ ਚਾਹੀਦੀ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ।",
+      "transliteration": "Mennu raahdaari chahidi hai, kirpa karke.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T02:41:48.307518"
+    },
+    {
+      "english": "I’d like to know the price.",
+      "punjabi": "ਮੈਂ ਦਾਮ ਜਾਣਨਾ ਚਾਹੁੰਦਾ ਹਾਂ।",
+      "transliteration": "Main daam jaan-na chahunda haan.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T02:41:48.307533"
+    },
+    {
+      "english": "Please tell me how to get there.",
+      "punjabi": "ਕਿਰਪਾ ਕਰਕੇ ਦੱਸੋ, ਉੱਥੇ ਕਿਵੇਂ ਪਹੁੰਚਾਂ।",
+      "transliteration": "Kirpa karke dasso, uthhe kiven pahunchan.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T02:41:48.307534"
     }
   ],
-  "last_updated": "2026-12-29T17:51:53.853635"
+  "last_updated": "2026-12-30T02:41:48.307535"
 }
