@@ -4941,7 +4941,28 @@
       "transliteration": "Kirpa karke dasso, uthhe kiven pahunchan.",
       "category": "Purpose",
       "generated_at": "2026-12-30T02:41:48.307534"
+    },
+    {
+      "english": "I’m feeling proud of myself today.",
+      "punjabi": "ਮੈਂ ਅੱਜ ਆਪਣੇ ਆਪ ‘ਤੇ ਮਾਣ ਮਹਿਸੂਸ ਕਰ ਰਿਹਾ ਹਾਂ।",
+      "transliteration": "Main aaj apne aap te maan mehsoos kar reha haan.",
+      "category": "Feelings",
+      "generated_at": "2026-12-30T10:08:55.465147"
+    },
+    {
+      "english": "Right now, I feel a little uneasy.",
+      "punjabi": "ਹੁਣੇ-ਹੁਣੇ ਮੈਨੂੰ ਥੋੜ੍ਹਾ ਬੇਚੈਨ ਮਹਿਸੂਸ ਹੋ ਰਿਹਾ ਹੈ।",
+      "transliteration": "Hune-hune mainu thoda bechain mehsoos ho reha hai.",
+      "category": "Feelings",
+      "generated_at": "2026-12-30T10:08:55.465164"
+    },
+    {
+      "english": "I feel frustrated because it won’t work.",
+      "punjabi": "ਮੈਨੂੰ ਨਿਰਾਸ਼ਾ ਹੋ ਰਹੀ ਹੈ, ਇਹ ਨਹੀਂ ਚੱਲਦਾ।",
+      "transliteration": "Mainu niraasha ho rahi hai, eh nahi chal da.",
+      "category": "Feelings",
+      "generated_at": "2026-12-30T10:08:55.465166"
     }
   ],
-  "last_updated": "2026-12-30T02:41:48.307535"
+  "last_updated": "2026-12-30T10:08:55.465168"
 }
