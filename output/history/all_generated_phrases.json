@@ -4962,7 +4962,28 @@
       "transliteration": "Mainu niraasha ho rahi hai, eh nahi chal da.",
       "category": "Feelings",
       "generated_at": "2026-12-30T10:08:55.465166"
+    },
+    {
+      "english": "I’ll face it, no matter what.",
+      "punjabi": "ਮੈਂ ਇਸ ਦਾ ਸਾਹਮਣਾ ਕਰਾਂਗਾ, ਜੋ ਵੀ ਹੋਵੇ।",
+      "transliteration": "Main is da saamna karanga, jo vi hove",
+      "category": "Courage",
+      "generated_at": "2026-12-30T17:34:41.445299"
+    },
+    {
+      "english": "Don’t panic, just take a breath.",
+      "punjabi": "ਘਬਰਾਓ ਨਹੀਂ, ਸਿਰਫ ਸਾਹ ਲਓ।",
+      "transliteration": "Ghabraao nahi, sirf saah lo",
+      "category": "Courage",
+      "generated_at": "2026-12-30T17:34:41.445318"
+    },
+    {
+      "english": "I’m scared, but I’ll try anyway.",
+      "punjabi": "ਮੈਨੂੰ ਡਰ ਲੱਗਦਾ ਹੈ, ਪਰ ਫਿਰ ਵੀ ਕੋਸ਼ਿਸ਼ ਕਰਾਂਗਾ।",
+      "transliteration": "Mainu darr lagda hai, par phir vi koshish karanga",
+      "category": "Courage",
+      "generated_at": "2026-12-30T17:34:41.445319"
     }
   ],
-  "last_updated": "2026-12-30T10:08:55.465168"
+  "last_updated": "2026-12-30T17:34:41.445321"
 }
