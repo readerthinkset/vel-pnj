@@ -5004,7 +5004,28 @@
       "transliteration": "Maaf karna, main tenu dukh ditta, yaar.",
       "category": "Relationships",
       "generated_at": "2026-12-31T02:02:37.169221"
+    },
+    {
+      "english": "Hey, how’s your day going, friend?",
+      "punjabi": "ਹੇ, ਤੇਰਾ ਦਿਨ ਕਿਵੇਂ ਜਾ ਰਿਹਾ, ਦੋਸਤ?",
+      "transliteration": "Hey, tera din kiven ja reha, dost?",
+      "category": "Greetings",
+      "generated_at": "2026-12-31T10:00:26.554794"
+    },
+    {
+      "english": "Hi! How are things with you today?",
+      "punjabi": "ਹੈਲੋ! ਅੱਜ ਤੇਰੇ ਨਾਲ ਸਭ ਠੀਕ ਹੈ?",
+      "transliteration": "Hello! Ajj tere naal sab theek hai?",
+      "category": "Greetings",
+      "generated_at": "2026-12-31T10:00:26.554805"
+    },
+    {
+      "english": "Hello, hope you’re doing great today.",
+      "punjabi": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ, ਉਮੀਦ ਹੈ ਅੱਜ ਤੁਸੀਂ ਬਹੁਤ ਵਧੀਆ ਹੋ।",
+      "transliteration": "Sat Sri Akal, umeed hai ajj tusi bahut vadiya ho.",
+      "category": "Greetings",
+      "generated_at": "2026-12-31T10:00:26.554807"
     }
   ],
-  "last_updated": "2026-12-31T02:02:37.169223"
+  "last_updated": "2026-12-31T10:00:26.554809"
 }
