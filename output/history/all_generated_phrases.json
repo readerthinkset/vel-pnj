@@ -4983,7 +4983,28 @@
       "transliteration": "Mainu darr lagda hai, par phir vi koshish karanga",
       "category": "Courage",
       "generated_at": "2026-12-30T17:34:41.445319"
+    },
+    {
+      "english": "Stay safe, okay, please.",
+      "punjabi": "ਸੁਰੱਖਿਅਤ ਰਹੋ, ਠੀਕ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ।",
+      "transliteration": "Surakhiyat raho, theek hai, kirpa karke.",
+      "category": "Relationships",
+      "generated_at": "2026-12-31T02:02:37.169205"
+    },
+    {
+      "english": "I’m rooting for you, always.",
+      "punjabi": "ਮੈਂ ਹਮੇਸ਼ਾ ਤੇਰੇ ਲਈ ਚੀਅਰ ਕਰਦਾ",
+      "transliteration": "Main hamesha tere layi cheer karda/ kardi haan.",
+      "category": "Relationships",
+      "generated_at": "2026-12-31T02:02:37.169220"
+    },
+    {
+      "english": "Sorry, I hurt you, yaar.",
+      "punjabi": "ਮਾਫ਼ ਕਰਨਾ, ਮੈਂ ਤੈਨੂੰ ਦੁੱਖ ਦਿੱਤਾ, ਯਾਰ।",
+      "transliteration": "Maaf karna, main tenu dukh ditta, yaar.",
+      "category": "Relationships",
+      "generated_at": "2026-12-31T02:02:37.169221"
     }
   ],
-  "last_updated": "2026-12-30T17:34:41.445321"
+  "last_updated": "2026-12-31T02:02:37.169223"
 }
