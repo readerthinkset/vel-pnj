@@ -5067,7 +5067,28 @@
       "transliteration": "Merīāṁ chintāvāṁ hun ruk sakdīāṁ han.",
       "category": "Inner Peace",
       "generated_at": "2027-01-01T02:20:26.771288"
+    },
+    {
+      "english": "Could I get one bottle of water?",
+      "punjabi": "ਕੀ ਮੈਂ ਇੱਕ ਬੋਤਲ ਪਾਣੀ ਲੈ ਸਕਦਾ ਹਾਂ?",
+      "transliteration": "Ki main ikk botal pani lai sakda han?",
+      "category": "Numbers",
+      "generated_at": "2027-01-01T10:30:56.261912"
+    },
+    {
+      "english": "Please give me two bananas, thanks.",
+      "punjabi": "ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਦੋ ਕੇਲੇ ਦਿਓ, ਧੰਨਵਾਦ।",
+      "transliteration": "Kirpa karke mainu do kèle deo, dhanwad.",
+      "category": "Numbers",
+      "generated_at": "2027-01-01T10:30:56.261926"
+    },
+    {
+      "english": "I want three cups of tea, please.",
+      "punjabi": "ਮੈਨੂੰ ਤਿੰਨ ਕੱਪ ਚਾਹ ਚਾਹੀਦੀ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ।",
+      "transliteration": "Mainu tin kapp chah chahidi hai, kirpa karke.",
+      "category": "Numbers",
+      "generated_at": "2027-01-01T10:30:56.261929"
     }
   ],
-  "last_updated": "2027-01-01T02:20:26.771290"
+  "last_updated": "2027-01-01T10:30:56.261932"
 }
