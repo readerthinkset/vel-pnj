@@ -5109,7 +5109,28 @@
       "transliteration": "Lokan te bharosa karo, par lorh pae jaancho.",
       "category": "Wisdom",
       "generated_at": "2027-01-01T18:04:33.388081"
+    },
+    {
+      "english": "We celebrate by sharing sweets with neighbors.",
+      "punjabi": "ਅਸੀਂ ਗੁਆਂਢੀਆਂ ਨਾਲ ਮਿੱਠੇ ਸਾਂਝੇ ਕਰਦੇ ਹਾਂ।",
+      "transliteration": "Asin gaondhian naal mithe sanjhe karde aan.",
+      "category": "Culture",
+      "generated_at": "2027-01-02T02:20:56.940546"
+    },
+    {
+      "english": "Families visit each other during celebrations.",
+      "punjabi": "ਪਰਿਵਾਰ ਤਿਉਹਾਰਾਂ ਦੌਰਾਨ ਮਿਲਣ ਜਾਂਦੇ ਹਨ।",
+      "transliteration": "Parivaar tiewaraan dauran milan jaannde ne.",
+      "category": "Culture",
+      "generated_at": "2027-01-02T02:20:56.940558"
+    },
+    {
+      "english": "At the wedding, we sing and clap.",
+      "punjabi": "ਵਿਆਹ 'ਤੇ ਅਸੀਂ ਗਾਂਦੇ ਤੇ ਤਾਲੀਆਂ ਵਜਾਉਂਦੇ ਹਾਂ।",
+      "transliteration": "Viah te asin gandhe te taalaiyaan vajaunde aan.",
+      "category": "Culture",
+      "generated_at": "2027-01-02T02:20:56.940561"
     }
   ],
-  "last_updated": "2027-01-01T18:04:33.388083"
+  "last_updated": "2027-01-02T02:20:56.940563"
 }
